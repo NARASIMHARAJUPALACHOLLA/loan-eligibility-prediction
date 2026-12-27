@@ -1,0 +1,12 @@
+,accuracy_drop
+Credit_History,0.1626
+LoanAmount_log,0.0081
+ApplicantIncome_log,0.0081
+Education,0.0081
+Property_Area,0.0081
+Dependents,0.0081
+CoapplicantIncome_sqrt,0.0
+Married,0.0
+Gender,0.0
+Loan_Amount_Term,0.0
+Self_Employed,0.0

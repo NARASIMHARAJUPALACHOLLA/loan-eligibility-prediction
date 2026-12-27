@@ -1,0 +1,4 @@
+Model,CV accuracy,Accuracy,Precision,Recall,F1
+KNN,0.8004,0.8618,0.84,0.9882,0.9081
+SVM,0.7984,0.8537,0.8317,0.9882,0.9032
+Decision Tree,0.7984,0.8537,0.8317,0.9882,0.9032
