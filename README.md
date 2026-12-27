@@ -4,23 +4,7 @@ Predicts whether a loan application to Dream Housing Finance should be approved 
 
 ## Workflow
 
-```mermaid
-flowchart TD
-    A[Load train and test CSV] --> B[Exploratory data analysis]
-    B --> C[Feature engineering<br/>log and square-root transforms]
-    C --> D[Stratified train / validation split]
-    D --> E[Preprocessing pipeline<br/>impute, scale, one-hot encode]
-    E --> F[KNN]
-    E --> G[SVM]
-    E --> H[Decision Tree]
-    F --> I[GridSearchCV, 5-fold]
-    G --> I
-    H --> I
-    I --> J[Compare accuracy, precision, recall, F1]
-    J --> K[Select best model by CV score]
-    K --> L[Leave-One-Feature-Out analysis]
-    L --> M[Retrain on all data and predict test set]
-```
+![Project workflow](flowchart.png)
 
 ## Dataset
 
